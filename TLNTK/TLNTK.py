@@ -1,8 +1,8 @@
-import math
-
+import math #kustutasin * from 
+#lisasin sisenditele float(input(...)), et arvutada arvudega. parandasin jutumärkide ja sulude vead, lisasin puuduvad tähed. lisasin t diagonaali arvutamise oli sqr ja lõppus pidi olema t.
 print("Ruudu karakteristikud")
-a = float(input("Sisesta ruudu külje pikkus => "))
-S = a ** 2
+a = float(input("Sisesta ruudu külje pikkus => ")) 
+S = a ** 2                           
 print("Ruudu pindala", S)
 P = 4 * a
 print("Ruudu ümbermõõt", P)
